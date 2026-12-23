@@ -1,0 +1,8 @@
+{
+  "reps": 30,
+  "first_seed": 1,
+  "time_limit_s": 10.0,
+  "python": "3.13.18",
+  "ortools": "9.15.6755",
+  "machine": "x86_64"
+}

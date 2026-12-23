@@ -1,0 +1,323 @@
+{
+  "seed": 42,
+  "fleet": 10,
+  "groups": [
+    {
+      "gid": "G01",
+      "size": 14,
+      "wheelchair": 1,
+      "elderly_share": 0.25,
+      "risk": 0.44
+    },
+    {
+      "gid": "G02",
+      "size": 6,
+      "wheelchair": 0,
+      "elderly_share": 0.7,
+      "risk": 0.32
+    },
+    {
+      "gid": "G03",
+      "size": 11,
+      "wheelchair": 1,
+      "elderly_share": 0.48,
+      "risk": 0.47
+    },
+    {
+      "gid": "G04",
+      "size": 9,
+      "wheelchair": 0,
+      "elderly_share": 0.16,
+      "risk": 0.21
+    },
+    {
+      "gid": "G05",
+      "size": 7,
+      "wheelchair": 1,
+      "elderly_share": 0.37,
+      "risk": 0.38
+    },
+    {
+      "gid": "G06",
+      "size": 14,
+      "wheelchair": 1,
+      "elderly_share": 0.5,
+      "risk": 0.43
+    },
+    {
+      "gid": "G07",
+      "size": 10,
+      "wheelchair": 1,
+      "elderly_share": 0.58,
+      "risk": 0.53
+    },
+    {
+      "gid": "G08",
+      "size": 12,
+      "wheelchair": 0,
+      "elderly_share": 0.77,
+      "risk": 0.34
+    },
+    {
+      "gid": "G09",
+      "size": 8,
+      "wheelchair": 0,
+      "elderly_share": 0.23,
+      "risk": 0.03
+    },
+    {
+      "gid": "G10",
+      "size": 7,
+      "wheelchair": 1,
+      "elderly_share": 0.56,
+      "risk": 0.52
+    },
+    {
+      "gid": "G11",
+      "size": 13,
+      "wheelchair": 0,
+      "elderly_share": 0.2,
+      "risk": 0.19
+    },
+    {
+      "gid": "G12",
+      "size": 10,
+      "wheelchair": 0,
+      "elderly_share": 0.66,
+      "risk": 0.44
+    },
+    {
+      "gid": "G13",
+      "size": 5,
+      "wheelchair": 0,
+      "elderly_share": 0.35,
+      "risk": 0.26
+    },
+    {
+      "gid": "G14",
+      "size": 7,
+      "wheelchair": 0,
+      "elderly_share": 0.7,
+      "risk": 0.5
+    },
+    {
+      "gid": "G15",
+      "size": 7,
+      "wheelchair": 1,
+      "elderly_share": 0.26,
+      "risk": 0.4
+    },
+    {
+      "gid": "G16",
+      "size": 13,
+      "wheelchair": 1,
+      "elderly_share": 0.15,
+      "risk": 0.31
+    },
+    {
+      "gid": "G17",
+      "size": 11,
+      "wheelchair": 0,
+      "elderly_share": 0.57,
+      "risk": 0.31
+    },
+    {
+      "gid": "G18",
+      "size": 14,
+      "wheelchair": 0,
+      "elderly_share": 0.39,
+      "risk": 0.13
+    },
+    {
+      "gid": "G19",
+      "size": 4,
+      "wheelchair": 0,
+      "elderly_share": 0.09,
+      "risk": 0.09
+    },
+    {
+      "gid": "G20",
+      "size": 6,
+      "wheelchair": 0,
+      "elderly_share": 0.39,
+      "risk": 0.24
+    },
+    {
+      "gid": "G21",
+      "size": 7,
+      "wheelchair": 0,
+      "elderly_share": 0.58,
+      "risk": 0.38
+    },
+    {
+      "gid": "G22",
+      "size": 6,
+      "wheelchair": 0,
+      "elderly_share": 0.35,
+      "risk": 0.28
+    },
+    {
+      "gid": "G23",
+      "size": 11,
+      "wheelchair": 1,
+      "elderly_share": 0.26,
+      "risk": 0.16
+    },
+    {
+      "gid": "G24",
+      "size": 4,
+      "wheelchair": 0,
+      "elderly_share": 0.11,
+      "risk": 0.0
+    },
+    {
+      "gid": "G25",
+      "size": 8,
+      "wheelchair": 0,
+      "elderly_share": 0.1,
+      "risk": 0.04
+    },
+    {
+      "gid": "G26",
+      "size": 8,
+      "wheelchair": 0,
+      "elderly_share": 0.48,
+      "risk": 0.25
+    },
+    {
+      "gid": "G27",
+      "size": 4,
+      "wheelchair": 0,
+      "elderly_share": 0.19,
+      "risk": 0.17
+    },
+    {
+      "gid": "G28",
+      "size": 6,
+      "wheelchair": 0,
+      "elderly_share": 0.42,
+      "risk": 0.06
+    },
+    {
+      "gid": "G29",
+      "size": 4,
+      "wheelchair": 0,
+      "elderly_share": 0.29,
+      "risk": 0.17
+    },
+    {
+      "gid": "G30",
+      "size": 5,
+      "wheelchair": 0,
+      "elderly_share": 0.62,
+      "risk": 0.36
+    },
+    {
+      "gid": "G31",
+      "size": 12,
+      "wheelchair": 0,
+      "elderly_share": 0.25,
+      "risk": 0.11
+    },
+    {
+      "gid": "G32",
+      "size": 5,
+      "wheelchair": 0,
+      "elderly_share": 0.61,
+      "risk": 0.32
+    },
+    {
+      "gid": "G33",
+      "size": 10,
+      "wheelchair": 1,
+      "elderly_share": 0.38,
+      "risk": 0.55
+    },
+    {
+      "gid": "G34",
+      "size": 10,
+      "wheelchair": 0,
+      "elderly_share": 0.28,
+      "risk": 0.01
+    },
+    {
+      "gid": "G35",
+      "size": 12,
+      "wheelchair": 1,
+      "elderly_share": 0.07,
+      "risk": 0.26
+    },
+    {
+      "gid": "G36",
+      "size": 12,
+      "wheelchair": 2,
+      "elderly_share": 0.18,
+      "risk": 0.32
+    },
+    {
+      "gid": "G37",
+      "size": 9,
+      "wheelchair": 1,
+      "elderly_share": 0.12,
+      "risk": 0.25
+    },
+    {
+      "gid": "G38",
+      "size": 8,
+      "wheelchair": 0,
+      "elderly_share": 0.82,
+      "risk": 0.47
+    },
+    {
+      "gid": "G39",
+      "size": 5,
+      "wheelchair": 0,
+      "elderly_share": 0.55,
+      "risk": 0.18
+    },
+    {
+      "gid": "G40",
+      "size": 13,
+      "wheelchair": 2,
+      "elderly_share": 0.28,
+      "risk": 0.4
+    }
+  ],
+  "hotels": [
+    {
+      "hid": "H1",
+      "beds": 68,
+      "accessible_beds": 5,
+      "price": 233,
+      "minutes_to_haram": 5
+    },
+    {
+      "hid": "H2",
+      "beds": 80,
+      "accessible_beds": 6,
+      "price": 195,
+      "minutes_to_haram": 8
+    },
+    {
+      "hid": "H3",
+      "beds": 92,
+      "accessible_beds": 6,
+      "price": 162,
+      "minutes_to_haram": 12
+    },
+    {
+      "hid": "H4",
+      "beds": 88,
+      "accessible_beds": 6,
+      "price": 122,
+      "minutes_to_haram": 18
+    },
+    {
+      "hid": "H5",
+      "beds": 72,
+      "accessible_beds": 5,
+      "price": 105,
+      "minutes_to_haram": 25
+    }
+  ]
+}

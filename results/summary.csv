@@ -1,0 +1,9 @@
+scenario,method,n,hard_ok_pct_mean,hard_ok_pct_sd,unassigned_pilgrims_mean,unassigned_pilgrims_sd,no_seat_pilgrims_mean,no_seat_pilgrims_sd,soft_ok_pct_mean,soft_ok_pct_sd,cost_per_pilgrim_mean,cost_per_pilgrim_sd,risk_weighted_minutes_mean,risk_weighted_minutes_sd,moved_pct_mean,moved_pct_sd,seconds_mean,seconds_sd
+baseline,A,30,100.0,0.0,0,0.0,0,0.0,48.267,22.333,170.856,2.479,15.285,0.608,0.0,0.0,0.0,0.0
+baseline,B,30,100.0,0.0,0,0.0,0,0.0,100.0,0.0,169.889,2.407,11.835,0.46,0.0,0.0,0.592,0.469
+room_shortage,A,30,100.0,0.0,0,0.0,0,0.0,48.267,22.333,174.829,4.286,14.994,0.782,6.657,4.262,0.0,0.0
+room_shortage,B,30,99.054,1.638,3.367,5.84,0,0.0,96.718,7.574,171.411,5.572,11.516,0.549,6.814,4.366,0.0,0.0
+room_shortage,C,30,100.0,0.0,0,0.0,0,0.0,100.0,0.0,173.413,4.019,11.461,0.542,6.652,4.083,0.023,0.018
+bus_breakdown,A,30,88.01,4.489,0,0.0,42.767,14.272,48.267,22.333,167.263,2.299,15.285,0.608,0.0,0.0,0.0,0.0
+bus_breakdown,B,30,88.478,5.529,0,0.0,41.133,18.307,100.0,0.0,166.941,2.551,11.835,0.46,0.0,0.0,0.0,0.0
+bus_breakdown,C,30,98.934,1.689,0,0.0,3.7,5.826,100.0,0.0,174.853,2.56,11.278,0.369,7.38,2.662,0.12,0.094

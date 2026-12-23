@@ -1,0 +1,18 @@
+﻿stage,category,count,note
+identified,total records,32,مجموع الاستعلامات الـ11
+duplicates,تحسين النقل بالحافلات,2,DOI والعنوان
+duplicates,محاكاة النقل,2,
+duplicates,التنبؤ بالازدحام,1,
+duplicates,تعلم الآلة للحشود,2,
+duplicates,رضا الحجاج,1,
+duplicates,استخدام اعتمرنا,1,
+duplicates,دراسة Umroo المنشورة,2,
+after_dedup,unique records,21,
+excluded,تصحيح ومقال صيدلي خارج النطاق,2,
+excluded,فهارس وقوائم دورية,2,
+excluded,صفحة مؤلف,1,
+excluded,دراستان أقل اتصالًا بسؤال المخاطر,2,
+excluded,دليلان تعريفيان للمستودع,2,
+excluded,صفحة عدد المجلة,1,
+included,relevant works,11,10 دراسات في المصفوفة + ورقة مؤتمر Umroo للمقارنة السياقية
+matrix,studies in matrix,10,
